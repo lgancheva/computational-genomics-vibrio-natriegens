@@ -37,6 +37,7 @@ Assignment of sequencing reads to corresponding locus tags based on alignment in
 
 Functional enrichment analysis using KEGG pathway hierarchies (levels B and C) to identify overrepresented biological functions.
 
+![Pipeline](algorithm.jpg)
 
 ## Technologies
 
