@@ -54,7 +54,7 @@ Genome assemblies used in this project:
 
 Sequencing and annotation data were obtained from public genomic databases (NCBI Genomes, Gene Expression Omnibus (GEO)).
 
-# Installation
+## Installation
 
 ```bash
 git clone https://github.com/lgancheva/computational-genomics-vibrio-natriegens.git
