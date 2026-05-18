@@ -28,11 +28,10 @@ Function 3: Reference tags conversion
             Parameters: uniq_tags -> text file that contains one locus tag per row
                         startcode -> starting symbols of the locus tag names
                                      (should match the locus tags in the text file)
-                        return_file -> name of the text file that will be returned
 This function takes text file with locus tags (one per row) and matches them to
 the final dictionary from Function 2, in order to take the locus tags that
 correspond to the reference assembly.
-Finally, it writes the reference locus tags in a new text file (one per row).
+Finally, it appends the reference locus tags in a list.
 
 Function 4: Conversion of reference tags to old version
             Parameters: feature_table -> feature table of the reference genome
